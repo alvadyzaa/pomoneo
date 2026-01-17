@@ -4,6 +4,8 @@
 
 Built entirely with **Vanilla JavaScript**, HTML, and CSS (No frameworks!), demonstrating solid understanding of DOM manipulation, LocalStorage, and modern CSS layout.
 
+<img width="1920" height="1440" alt="636shots_so" src="https://github.com/user-attachments/assets/56765c22-f56a-4d5c-b933-19ca7e4caf62" />
+
 ## ✨ Key Features
 
 * **🎨 Neo-Brutalism Design:** High contrast, bold borders, and solid shadows.
