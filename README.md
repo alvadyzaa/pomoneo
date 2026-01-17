@@ -22,11 +22,5 @@ Built entirely with **Vanilla JavaScript**, HTML, and CSS (No frameworks!), demo
 * **JavaScript (ES6+)** - Logic, DOM Manipulation, and State Management.
 * **Feather Icons** - Lightweight iconography.
 
-## 🚀 How to Run
-
-1.  Clone this repository.
-2.  Open `index.html` in your browser.
-3.  That's it! No `npm install` or build step required.
-
 ---
-*Created by [Your Name/Alvadyza]*
+*Made with love by me*
